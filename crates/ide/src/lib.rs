@@ -51,6 +51,7 @@ mod status;
 mod syntax_highlighting;
 mod test_explorer;
 mod typing;
+mod view_asm;
 mod view_crate_graph;
 mod view_hir;
 mod view_item_tree;
